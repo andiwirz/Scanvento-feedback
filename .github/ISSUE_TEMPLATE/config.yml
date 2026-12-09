@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Sicherheitslücke melden / Report a security vulnerability
-    url: https://github.com/andiwirz/Scanvento-feedback/blob/main/SECURITY.md
-    about: Bitte vertraulich an contact@scanvento.com – nicht als öffentliches Issue. / Please report confidentially to contact@scanvento.com, not as a public issue.
+    url: https://github.com/andiwirz/Scanvento-feedback/security/advisories/new
+    about: Vertraulich auf GitHub oder an contact@scanvento.com – nicht als öffentliches Issue. / Confidentially on GitHub or to contact@scanvento.com – not as a public issue.
   - name: Downloads
     url: https://github.com/andiwirz/Scanvento-releases/releases/latest
     about: Installer, Agenten und Collectors jeder Version, mit Prüfsummen. / Installers, agents and collectors of every release, with checksums.

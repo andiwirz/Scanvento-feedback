@@ -8,7 +8,7 @@ body:
       value: |
         Danke für die Meldung! Bitte keine Passwörter, Tokens, Lizenzschlüssel oder internen Hostnamen/IP-Adressen einfügen.
         Thanks for reporting! Please do not paste passwords, tokens, licence keys or internal host names/IP addresses.
-        **Sicherheitslücken / security vulnerabilities:** contact@scanvento.com (siehe/see SECURITY.md).
+        **Sicherheitslücken / security vulnerabilities:** vertraulich / confidentially – https://github.com/andiwirz/Scanvento-feedback/security/advisories/new oder/or contact@scanvento.com (SECURITY.md).
   - type: input
     id: version
     attributes:

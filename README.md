@@ -25,7 +25,7 @@ Hier melden Sie Fehler, wünschen sich Funktionen oder stellen Fragen zu [Scanve
 | 🐞 **Fehler melden** | [Neues Issue → «Fehler»](../../issues/new?template=bug_report.yml) |
 | 💡 **Funktion wünschen** | [Neues Issue → «Wunsch»](../../issues/new?template=feature_request.yml) |
 | ❓ **Frage stellen** | [Neues Issue → «Frage»](../../issues/new?template=question.yml) |
-| 🔒 **Sicherheitslücke** | bitte **nicht** hier, sondern vertraulich an **contact@scanvento.com** ([SECURITY.md](SECURITY.md)) |
+| 🔒 **Sicherheitslücke** | bitte **nicht** als Issue, sondern vertraulich: [privat melden](https://github.com/andiwirz/Scanvento-feedback/security/advisories/new) oder an **contact@scanvento.com** ([SECURITY.md](SECURITY.md)) |
 | ⬇ **Downloads** | [Scanvento-releases](https://github.com/andiwirz/Scanvento-releases/releases/latest) |
 
 Bevor Sie ein neues Issue erstellen, schauen Sie bitte, ob es schon gemeldet wurde ([offene Issues](../../issues)).
@@ -47,7 +47,7 @@ This is where you report bugs, request features or ask questions about [Scanvent
 | 🐞 **Report a bug** | [New issue → "Bug"](../../issues/new?template=bug_report.yml) |
 | 💡 **Request a feature** | [New issue → "Feature request"](../../issues/new?template=feature_request.yml) |
 | ❓ **Ask a question** | [New issue → "Question"](../../issues/new?template=question.yml) |
-| 🔒 **Security vulnerability** | please **not** here – send it confidentially to **contact@scanvento.com** ([SECURITY.md](SECURITY.md)) |
+| 🔒 **Security vulnerability** | please **not** as an issue, but confidentially: [report privately](https://github.com/andiwirz/Scanvento-feedback/security/advisories/new) or to **contact@scanvento.com** ([SECURITY.md](SECURITY.md)) |
 | ⬇ **Downloads** | [Scanvento-releases](https://github.com/andiwirz/Scanvento-releases/releases/latest) |
 
 Before opening a new issue, please check whether it has been reported already ([open issues](../../issues)).

@@ -1,6 +1,10 @@
 # Sicherheitslücken melden / Reporting security vulnerabilities
 
-**Bitte melden Sie Sicherheitslücken nicht öffentlich als Issue.** Schreiben Sie stattdessen an **contact@scanvento.com** mit dem Betreff «Security».
+**Bitte melden Sie Sicherheitslücken nicht öffentlich als Issue.** Zwei vertrauliche Wege:
+
+1. **Auf GitHub:** [Sicherheitslücke privat melden](https://github.com/andiwirz/Scanvento-feedback/security/advisories/new) (Reiter *Security → Report a vulnerability*). Nur Sie und das
+   Scanvento-Team sehen die Meldung; Rückfragen und der Stand der Behebung laufen dort.
+2. **Per E-Mail** an **contact@scanvento.com** mit dem Betreff «Security».
 
 Hilfreich sind:
 - betroffene Version von Scanvento (in der App: Hilfe → Problem melden, Abschnitt «Kontext»), Betriebsart (Docker, Linux, Windows, Kubernetes, TrueNAS …) und Datenbank (PostgreSQL oder SQL Server)
@@ -12,7 +16,11 @@ Wir bestätigen den Eingang so schnell wie möglich, halten Sie über den Stand 
 
 ---
 
-**Please do not report security vulnerabilities as public issues.** Write to **contact@scanvento.com** with the subject "Security" instead.
+**Please do not report security vulnerabilities as public issues.** Two confidential ways:
+
+1. **On GitHub:** [report a vulnerability privately](https://github.com/andiwirz/Scanvento-feedback/security/advisories/new) (tab *Security → Report a vulnerability*). Only you and the
+   Scanvento team see the report; questions and the status of the fix are handled there.
+2. **By e-mail** to **contact@scanvento.com** with the subject "Security".
 
 Helpful details:
 - affected Scanvento version (in the app: Help → Report a problem, section "Context"), deployment (Docker, Linux, Windows, Kubernetes, TrueNAS …) and database (PostgreSQL or SQL Server)

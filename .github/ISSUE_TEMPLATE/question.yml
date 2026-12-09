@@ -18,3 +18,4 @@ body:
     id: version
     attributes:
       label: Version (optional)
+      description: In der App unter Hilfe → Problem melden, Abschnitt «Kontext» / In the app under Help → Report a problem, section "Context"

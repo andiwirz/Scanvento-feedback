@@ -1,21 +1,21 @@
 # Sicherheitslücken melden / Reporting security vulnerabilities
 
-**Bitte melde Sicherheitslücken nicht öffentlich als Issue.** Schreibe stattdessen an **contact@scanvento.com** mit dem Betreff «Security».
+**Bitte melden Sie Sicherheitslücken nicht öffentlich als Issue.** Schreiben Sie stattdessen an **contact@scanvento.com** mit dem Betreff «Security».
 
 Hilfreich sind:
-- betroffene Version von Scanvento (Administration → System) und Betriebsart (Docker, Linux, Windows, Kubernetes, TrueNAS)
+- betroffene Version von Scanvento (in der App: Hilfe → Problem melden, Abschnitt «Kontext»), Betriebsart (Docker, Linux, Windows, Kubernetes, TrueNAS …) und Datenbank (PostgreSQL oder SQL Server)
 - Beschreibung der Lücke und mögliche Auswirkungen
 - Schritte zum Nachstellen bzw. ein Proof of Concept
 - ob und wie die Lücke bereits ausgenutzt wird
 
-Wir bestätigen den Eingang so schnell wie möglich, halten dich über den Stand auf dem Laufenden und nennen dich auf Wunsch in den Versionshinweisen.
+Wir bestätigen den Eingang so schnell wie möglich, halten Sie über den Stand auf dem Laufenden und nennen Sie auf Wunsch in den Versionshinweisen.
 
 ---
 
 **Please do not report security vulnerabilities as public issues.** Write to **contact@scanvento.com** with the subject "Security" instead.
 
 Helpful details:
-- affected Scanvento version (Administration → System) and deployment (Docker, Linux, Windows, Kubernetes, TrueNAS)
+- affected Scanvento version (in the app: Help → Report a problem, section "Context"), deployment (Docker, Linux, Windows, Kubernetes, TrueNAS …) and database (PostgreSQL or SQL Server)
 - description of the vulnerability and its possible impact
 - steps to reproduce or a proof of concept
 - whether and how it is being exploited

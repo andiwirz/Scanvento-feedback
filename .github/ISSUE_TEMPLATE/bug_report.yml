@@ -13,8 +13,8 @@ body:
     id: version
     attributes:
       label: Version
-      description: Administration → System, z. B. 0.0.12 / e.g. 0.0.12
-      placeholder: "0.0.12"
+      description: In der App unter Hilfe → Problem melden, Abschnitt «Kontext», z. B. 0.0.83 / In the app under Help → Report a problem, section "Context", e.g. 0.0.83
+      placeholder: "0.0.83"
     validations:
       required: true
   - type: dropdown
@@ -23,12 +23,24 @@ body:
       label: Betriebsart / Deployment
       options:
         - Docker / Docker Compose
+        - All-in-one-Container / all-in-one container
         - Linux (Paket / package)
         - Windows
         - Kubernetes / Helm / OpenShift
-        - TrueNAS
+        - VMware (OVA)
+        - TrueNAS / Unraid
         - Cloud (Render, Oracle Cloud, Hugging Face …)
         - Andere / Other
+    validations:
+      required: true
+  - type: dropdown
+    id: database
+    attributes:
+      label: Datenbank / Database
+      options:
+        - PostgreSQL
+        - SQL Server (Vorschau / preview)
+        - Weiss nicht / Don't know
     validations:
       required: true
   - type: dropdown
@@ -54,7 +66,7 @@ body:
     id: what
     attributes:
       label: Was ist passiert? / What happened?
-      description: Und was hast du stattdessen erwartet? / And what did you expect instead?
+      description: Und was haben Sie stattdessen erwartet? / And what did you expect instead?
     validations:
       required: true
   - type: textarea
